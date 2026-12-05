@@ -160,7 +160,7 @@
     {
       "name": "HUB梅田茶屋町店",
       "status": {
-        "アクリルスタンド The Last Order 高垣楓": "販売中",
+        "アクリルスタンド The Last Order 高垣楓": "SOLD OUT",
         "アクリルスタンド The Last Order 川島瑞樹": "販売中",
         "アクリルスタンド The Last Order 佐藤心": "販売中",
         "アクリルスタンド The Last Order 三船美優": "販売中",
@@ -318,6 +318,6 @@
       }
     }
   ],
-  "lastUpdated": "2026/12/05 15:16",
+  "lastUpdated": "2026/12/05 17:38",
   "backUrl": "https://www.pub-hub.com/temp/CINDERELLA_GIRLS2.pdf"
 }
